@@ -1,0 +1,9 @@
+flowchart LR
+    Visitor[Visitor browser] --> HTML[Semantic HTML: sections and controls]
+    HTML --> CSS[CSS: layout, focus and responsive rules]
+    HTML --> JS[JavaScript: language controller]
+    JS --> Dict[Translation dictionary: kk, ru, en]
+    JS --> Store[(Optional browser language preference)]
+    Host[InfinityFree HTTPS static hosting] --> HTML
+    Host --> CSS
+    Host --> JS

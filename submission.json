@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B032189",
+  "full_name": "Zhapbar Assylzhan",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://assylzhan-portfolio.kesug.com/",
+  "repo_url": "https://github.com/aslzhanm/tsis01-24B032189",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,8 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Static portfolio; no authentication or contact form.",
+    "Public deployment, student translation verification, independent manual testing, and release verification pending."
+  ]
 }

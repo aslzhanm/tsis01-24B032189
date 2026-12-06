@@ -1,21 +1,18 @@
-# TSIS #01 — Personal website
+# TSIS #01 — Learning in motion
 
-## Student
-Individual KBTU student project. Student identity and public content must be confirmed by the student before publication. See `submission.json` for the submission metadata.
-
-## Links
-The public repository and deployed HTTPS address will be recorded in `submission.json` and `submission/02_Source.txt` after creation and verification.
+Individual personal portfolio by Zhapbar Assylzhan, a third-year KBTU student. See `submission.json` for grading metadata. The website itself does not display the student ID, grades, private contact details or account credentials.
 
 ## Scope
-A personal portfolio with Kazakh, Russian and English versions, eight required content sections and a mobile-friendly layout. No authentication, database, analytics or collection of visitor data. See `docs/01_requirements.md` and `docs/requirements.csv` for the baseline.
+A static portfolio in Kazakh, Russian and English with eight required sections, responsive layout, accessible controls and a public GitHub profile link. No authentication, database, tracking or contact form. See `docs/01_requirements.md` and `docs/requirements.csv`.
 
-## How to run
-Planned static site: from the repository root, run `python -m http.server 8000 --directory src`, then open `http://localhost:8000/` for local development only. The public release must use HTTPS. Implementation is not included in this planning commit.
+## Preview and deployment
+Run `python -m http.server 8000 --directory src` from the repository root; open `http://localhost:8000/` locally. Alternatively open `src/index.html` directly in a browser. No build step or package installation is required. Upload the **contents** of `src/` to InfinityFree `htdocs/`. The planned public address is recorded in `submission.json`; verify HTTPS before submitting.
 
 ## Repository map
-- `src/`: deployable website files.
+- `src/`: deployable website files (`index.html`, `styles.css`, `app.js`).
 - `docs/`: requirements, design, privacy, testing, review, deployment, reflection and evidence.
-- `ai/`: verbatim AI exchange records.
+- `docs/evidence/first-output/`: original first usable site source, not deployment files.
+- `ai/`: actual AI exchange records.
 - `submission/`: five final grading artifacts.
 
-This repository is public. Never commit secrets, private identifiers beyond required submission metadata, private photos, grades or account credentials.
+Use meaningful commits and create `v1.0` only after the final release and evidence have been verified. Never commit secrets, private documents, private photos, grades or account credentials. Report only real results and approvals.

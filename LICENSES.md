@@ -1,11 +1,11 @@
-# Sources and licenses
+# License and asset inventory
 
-Planning baseline: no external photos, icon sets, templates, fonts or third-party code libraries are planned. Record any reused item before publishing.
+| Item | Source / owner | License or permission |
+|---|---|---|
+| Personal biography, education, interests and goals | Student-provided facts | Student to verify and approve for publication |
+| Site code, CSS graphic and typography composition | Generated for this individual project using ChatGPT; reviewed by student | Original project material; no third-party portfolio template or external image asset used |
+| Translated copy | ChatGPT-assisted translation of student-provided facts | Student review required |
+| System fonts and standard Unicode symbols | Visitor's operating system/browser | No font files or third-party icon assets distributed |
+| GitHub link | Student's public profile | Link only; no GitHub logos or third-party assets copied |
 
-| Item | Source | Owner | License / permission |
-| --- | --- | --- | --- |
-| Course repository structure | Teacher-provided TSIS ZIP | Course instructor | Provided for use in this assignment; no additional license stated |
-| Planned portfolio text and code | Student-authored and ChatGPT-assisted project | Student / applicable AI output terms | Original project material; no third-party license claimed |
-| System fonts | Visitor operating system | Respective font vendors | No font files redistributed |
-
-Update this inventory if any external image, icon, component or other asset is introduced.
+No photographs, certificates, external components, downloaded icon sets, paid fonts or third-party JavaScript dependencies are distributed. Do not add reused assets without checking their license and recording the source.

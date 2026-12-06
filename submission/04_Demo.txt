@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: https://assylzhan-portfolio.kesug.com/
+Commit: v1.0 (planned, tag not yet created)
+Test credentials: not required
+Known limitations: Static site without accounts or contact form. Public deployment and final release verification pending.

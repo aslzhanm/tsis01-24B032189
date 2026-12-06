@@ -1,6 +1,6 @@
 # Content, privacy and ethics
 
-Status: proposed content inventory; facts and translated wording must be verified before publication.
+Status: populated from the student’s supplied facts on 2026-12-06. Student translation and public-content review pending.
 
 ## Content inventory (kk, ru, en)
 | Section | Kazakh | Russian | English | Source / owner |
@@ -14,10 +14,10 @@ Status: proposed content inventory; facts and translated wording must be verifie
 | contact | Байланыс | Контакты | Contact | Student-approved public professional profile |
 | privacy | Құпиялық | Конфиденциальность | Privacy | Original statement reflecting actual site behavior |
 
-Final wording will be kept in the site translation dictionary and checked against the inventory. No external photographs, certificates or icons are planned. Any additional asset must have an owner and documented permission/license in `LICENSES.md`.
+The current wording is in `src/index.html` (English fallback) and `src/app.js` (Russian and Kazakh). Final student verification remains pending. No external photographs, certificates or icons are planned. Any additional asset must have an owner and documented permission/license in `LICENSES.md`.
 
 ## Public / private / omitted
-Public only after confirmation: chosen display name, education, major, school, selected subjects, self-described hobbies, projects, goals and approved professional contact. Required student ID and full name go only into submission metadata and the required repository naming/form, not visible website content. Private or omitted: phone number, home address, grades, identity documents, private photos, personal account details, passwords and tokens. No private area is planned.
+Public only after confirmation: chosen display name, education, major, school, selected subjects, self-described hobbies, projects, goals and approved professional contact. The student’s chosen name is visible on the website. The required student ID is kept in grading metadata and required repository naming/form, not site content. Age and numerical academic targets are omitted; academic improvement is described generally. Private or omitted: phone number, home address, grades, identity documents, private photos, personal account details, passwords and tokens. No private area is planned.
 
 ## Permissions
 Use only the student's own content. No identifiable photos or information about other people without their permission. No third-party photos or copied portfolio templates are planned.
@@ -32,4 +32,13 @@ Use only the student's own content. No identifiable photos or information about 
 | Account security | Keep GitHub and hosting credentials out of prompts, files and screenshots; use account security controls. |
 
 ## Contact method
-A student-approved public professional profile link (e.g., GitHub) is planned. No contact form, tracking, password field or published phone number. Confirm the actual profile before release.
+The public profile `https://github.com/aslzhanm` is derived from the repository link supplied by the student. The site contains no contact form, tracking, password field or published phone number. The profile link must be verified by the student before release.
+
+## Implemented content details
+
+- KBTU, third year, computing technology and software, Lyceum No. 33 and Dostyq School.
+- PP1, OOP and Web Development, plus coursework in web, OOP, DevOps and Software Engineering.
+- Series, anime and workouts; course completion and third-year progress rather than fabricated awards.
+- Campus room availability project and the duration-feedback/regression-test contribution from Software Engineering practice.
+- Summer IELTS goal of 6–7, academic improvement and plans to study in a master’s program in Italy.
+- No personal photos, age, grades, address, phone number or invented achievements.

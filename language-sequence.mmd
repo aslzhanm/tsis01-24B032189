@@ -1,0 +1,15 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as Portfolio page
+    participant App as Language controller
+    participant Dict as Translation dictionary
+    participant Store as Browser localStorage
+    Visitor->>UI: Select KK, RU or EN
+    UI->>App: Request supported language
+    App->>Dict: Retrieve translation keys
+    Dict-->>App: Translated text and metadata
+    App->>UI: Update lang, labels, sections and title
+    opt Storage available
+        App->>Store: Save language preference only
+    end
+    UI-->>Visitor: Same section in selected language

@@ -1,0 +1,21 @@
+Local browser checks; 2026-12-06; Chromium 144.0.7559.96
+Source: src directory; HTML/CSS/JS loaded in memory using set_content/add_script_tag. Storage is simulated; not public hosting or actual browser persistence.
+T-01 PASS Student heading and three visible language buttons.
+T-02 PASS Education navigation, KBTU, school, year and three course cards present.
+T-03 PASS Three hobbies and educational milestone visible.
+T-04 PASS Featured project, three coursework cards and three goals found.
+T-05 PASS HTTPS GitHub link, privacy notice, no displayed ID, no forms or login; remote link reachability not checked.
+T-06 PASS ru: correct lang, heading, title, active state and anchor.
+T-07 PASS kk: correct lang, heading, title, active state and anchor.
+T-08 PASS en: correct lang, heading, title, active state and anchor.
+T-09 PASS All 82 keys are nonempty in each of three dictionaries; linguistic review is manual.
+T-10 PASS No horizontal overflow at 375, 768 or 1440 CSS px in all 3 languages (9 combinations).
+T-11 PASS Skip link focuses main; keyboard activates Russian; solid focus outline.
+T-12 PASS KK is written to simulated storage and restored on reinitialization; invalid value falls back to EN.
+T-13 PASS Simulated denied localStorage: EN fallback and RU switch successful.
+T-14 PASS Eight exact section markers, UTF-8, viewport, no images missing alt (no image elements).
+T-15 PASS 11 internal links resolve to unique IDs; external links use HTTPS.
+T-16 PASS No JS exceptions or unexpected external requests in inline local copy in Chromium 144.0.7559.96.
+T-17 PASS All three language controls are at least 44 x 44 CSS px.
+T-18 PASS English fallback and three-language explanation visible; inactive controls hidden.
+18/18 PASS

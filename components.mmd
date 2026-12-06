@@ -1,0 +1,9 @@
+flowchart LR
+    Visitor[Visitor browser] --> HTML[Semantic index.html: eight sections and controls]
+    HTML --> CSS[Embedded CSS: layout, focus, responsive rules]
+    HTML --> JS[app.js: language controller]
+    JS --> Dict[Translation dictionary: kk, ru, en]
+    JS --> Store[(Optional localStorage language preference)]
+    Ref[styles.css: reference copy] -. Synchronize .-> CSS
+    Host[InfinityFree HTTPS static hosting] --> HTML
+    Host --> JS

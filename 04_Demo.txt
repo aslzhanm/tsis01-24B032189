@@ -1,0 +1,4 @@
+URL: https://assylzhan-portfolio.kesug.com/
+Commit: v1.0
+Test credentials: not required
+Known limitations: Static site without accounts, contact form or backend; language switching requires JavaScript (English fallback available). Intermittent hosting access was observed before successful retries. Inline CSS and reference stylesheet must be synchronized for future changes. The release tag must be created on the final commit before submitting its full SHA in the form.

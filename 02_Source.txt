@@ -1,0 +1,4 @@
+Repository: https://github.com/aslzhanm/tsis01-24B032189
+Vibe-coding platform: ChatGPT (GPT-6.2)
+Vibe-coding project URL: not provided; no public share link used.
+Release: v1.0 (tag the final submission commit).

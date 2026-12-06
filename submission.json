@@ -14,7 +14,10 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Static portfolio; no authentication or contact form.",
-    "Public deployment, student translation verification, independent manual testing, and release verification pending."
+    "Static portfolio; no login, form or backend.",
+    "Language switching requires JavaScript; English fallback is available.",
+    "Intermittent hosting access was observed before successful retries; exact cause unconfirmed.",
+    "Final CSS is embedded in HTML; the reference stylesheet must be synchronized when editing.",
+    "No documented teacher checkpoint approvals; exhaustive cross-browser, accessibility, external link and real storage persistence checks not completed."
   ]
 }

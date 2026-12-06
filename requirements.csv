@@ -1,0 +1,34 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Provide a short student introduction and a visible language selector.,high,1
+FR-02,FR,,"Show verified KBTU education, major and previous school.",high,1
+FR-03,FR,,Show selected completed subjects with accurate descriptions.,high,1
+FR-04,FR,,"Show verified hobbies, achievements and extracurricular activities where available.",high,1
+FR-05,FR,,Show student projects or evidence of skills with safe links.,high,1
+FR-06,FR,,Show future study or career goals.,high,1
+FR-07,FR,,Show a safe professional contact link and privacy statement.,high,1
+FR-08,FR,,"Switch all essential content, navigation, labels and metadata among kk, ru and en.",high,1
+FR-09,FR,,"Provide section anchor navigation, preserving position when switching languages.",high,2
+FR-10,FR,,Remember language preference when storage is available and recover gracefully when unavailable.,high,2
+NFR-01,NFR,,Use responsive layout for phone and desktop with no horizontal scrolling at 375px.,high,1
+NFR-02,NFR,,"Provide usable navigation, readable typography and clear controls.",high,1
+NFR-03,NFR,,"Use semantic landmarks, keyboard focus, appropriate page language and image alt text.",high,1
+NFR-04,NFR,,Publish only student-approved data and no private identifiers or credentials in site content.,high,2
+NFR-05,NFR,,Serve the site and public resources over HTTPS; do not process or store visitor personal data.,high,2
+NFR-06,NFR,,"Keep HTML, CSS and JS maintainable with consistent identifiers and no unnecessary dependencies.",high,1
+NFR-07,NFR,,Use lightweight local resources and avoid unnecessary network requests.,high,2
+US-01,US,FR-01,As a visitor I want to understand who the student is.,high,1
+AC-01,AC,US-01,"Given the home page, When I open the site, Then I see the introduction and visible KK, RU and EN controls.",high,1
+US-02,US,FR-02,As an instructor I want to read the student education and subjects.,high,1
+AC-02,AC,US-02,"Given the portfolio, When I navigate to Education and Subjects, Then I find confirmed KBTU, major, school and selected subject descriptions.",high,1
+US-03,US,FR-04,As a visitor I want to learn about the student interests and activities.,high,1
+AC-03,AC,US-03,"Given the portfolio, When I open Activities, Then I see student-confirmed interests and available achievements or extracurricular evidence.",high,1
+US-04,US,FR-05,As a professional visitor I want to inspect skills and future goals.,high,1
+AC-04,AC,US-04,"Given the portfolio, When I navigate to Projects and Plans, Then I can read project evidence and the student future goals.",high,1
+US-05,US,FR-07,As a visitor I want to contact the student without disclosing unnecessary data.,high,1
+AC-05,AC,US-05,"Given the contact and privacy sections, When I inspect them, Then I find an approved professional link and a clear privacy statement without private contact details.",high,1
+US-06,US,FR-08,As a multilingual visitor I want to read the portfolio in my language.,high,1
+AC-06,AC,US-06,"Given any section, When I select KK, RU or EN, Then all essential content and metadata change, html.lang matches and the section remains available.",high,1
+US-07,US,FR-09,As a mobile or keyboard visitor I want to navigate without difficulty.,high,2
+AC-07,AC,US-07,"Given a 375px or desktop viewport, When I navigate by anchors and keyboard, Then controls remain reachable with visible focus and no horizontal scrolling.",high,2
+US-08,US,FR-10,As a returning visitor I want the site to work even when storage is blocked.,high,2
+AC-08,AC,US-08,"Given a supported language or unavailable storage, When I reload or switch languages, Then the preference is restored when possible or the site remains usable with a supported default.",high,2

@@ -1,15 +1,13 @@
 # AI-assisted review — 2026-12-06
-
-Tool: ChatGPT (GPT-6.2). The assistant inspected `src/index.html`, `src/styles.css`, `src/app.js`, the acceptance criteria and the first usable output. It ran browser checks before and after the quality revision. The following are actual findings, changes and proposed dispositions from this review. The student must inspect the changes and confirm the final decisions before submission. No student or teacher approval has been claimed yet.
+Tool: ChatGPT (GPT-6.2). The assistant examined source, acceptance criteria and initial output and ran browser checks. Decisions below describe the actual implementation/workflow: three recommendations were implemented in the quality update that the student uploaded, one overbroad verification proposal was corrected by separate hosted checks, and the optional backend/login alternative was not adopted. The student subsequently reported that the final site and navigation worked. These are not claims of teacher approval or separate written student approval of each row; the student must review them before submission.
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 |---|---|---|---|---|
-| R-01 | Constrain hero grid tracks and artwork width to stop overflow on tablet screens. | accepted (implemented; student confirmation pending) | The 768px Kazakh viewport overflowed to 917px. A layout fix addresses the cause. | `src/styles.css`; T-10; `docs/evidence/local-tests/before-fix.txt` |
-| R-02 | Enlarge the language switch buttons to at least 44x44 CSS pixels. | accepted (implemented; student confirmation pending) | Larger targets make language selection easier by touch. | `src/styles.css`; T-17 |
-| R-03 | Provide an explicit three-language notice and readable English fallback when JavaScript is disabled. | accepted (implemented; student confirmation pending) | Inactive language buttons could confuse visitors; the fallback should explain its limitation. | `src/index.html`, `src/styles.css`; T-18 |
-| R-04 | Use the local browser results as a check of the deployed site. | corrected (proposed; student confirmation pending) | Local DOM checks cannot prove remote HTTPS, asset loading or real persistence. Keep the evidence separate and obtain actual hosted checks. | `docs/04_testing.md`; local test method in `docs/evidence/browser-checks.py` |
-| R-05 | Add a backend, sign-in or contact form to make the portfolio more feature-rich. | rejected (proposed; student confirmation pending) | These are not necessary for the assignment, increase attack surface and complicate hosting. Retain the public GitHub contact link and privacy notice. | `src/index.html`; T-05; requirements and design decisions |
+| R-01 | Constrain hero grid tracks and artwork width to prevent tablet overflow. | accepted | KK viewport at 768px overflowed to 917px; root-cause layout fix. | `src/styles.css`, inline CSS in `src/index.html`; T-10; before-fix log |
+| R-02 | Enlarge language buttons to at least 44x44 CSS px. | accepted | Easier touch interaction. | `src/styles.css`, `src/index.html`; T-17 |
+| R-03 | Add a three-language no-JavaScript notice and English fallback. | accepted | Explain unavailable switching instead of leaving inactive controls. | `src/index.html`; T-18 |
+| R-04 | Treat local browser results as verification of the deployed site. | corrected | Local checks cannot establish live HTTPS, assets or actual persistence. Separate actual hosted checks revealed two deployment defects. | T-19–T-26; hosted screenshots; `docs/04_testing.md` |
+| R-05 | Add a backend, login or contact form to increase features (optional alternative considered in the AI review). | rejected | Not necessary for a public portfolio; adds attack surface and complexity. | Static source, T-05, design decisions |
 
-## Verification and remaining work
-
-Tests T-10, T-17 and T-18 passed after the implemented changes. No external packages were introduced. The content and accessibility checks do not constitute a full security or WCAG audit. Student verification of content, translations, the deployed revision and the independent tester's observations is still required. Confirm R-01 through R-05 with the student before recording final decisions in the submission report.
+## Follow-up hosting review
+The assistant diagnosed the missing entry filename from the student screenshot and recommended renaming it; the student performed the rename. The subsequent embedded-CSS workaround was implemented and uploaded, then confirmed visually on desktop and mobile. The original stylesheet failure cause was not established. Local final regression: 18/18 PASS. The student is responsible for the final review and release tag. No additional package or credential was introduced.
